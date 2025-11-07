@@ -1,5 +1,6 @@
 img {
     width: 500px;
+    margin-top: 4em;
 }
 
 body{ 
@@ -10,4 +11,54 @@ body{
 
 h1 {
     padding: 1em;
+}
+
+header, footer {
+    background-color: rgb(121, 156, 127);
+    text-align: left;
+    padding: 1.5rem 2rem;
+    border-bottom: 2px solid white;
+}
+
+nav a {
+    margin-right: 1.5rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: white;
+        transition: all 0.3s ease;
+
+}
+
+nav a:hover {
+    color: rgb(48, 93, 56);
+}
+
+footer a{
+    margin-right: 1.5rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: white;
+        transition: all 0.3s ease;
+
+}
+footer a:hover {
+    color: rgb(48, 93, 56);
+}
+
+ul {
+    padding-left: 30em;
+    padding-right: 30em;
+    padding-bottom: 5em;
+}
+.github-link {
+    color: white;
+    border: 2px solid white;
+    background-color: rgb(121, 156, 127);
+    padding: 20px 50px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.github-link:hover {
+    color:rgb(48, 93, 56);
 }
